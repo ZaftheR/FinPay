@@ -1,0 +1,11 @@
+id_producto,id_categoria,nombre_producto,comision_porcentaje,activo
+1,1,Transferencia entre usuarios FinPay,0.00,true
+2,1,Transferencia bancaria,0.50,true
+3,1,Transferencia inmediata,1.00,true
+4,2,Pago con codigo QR,0.80,true
+5,2,Pago de servicios,0.50,true
+6,2,Pago a comercios,1.20,true
+7,3,Recarga de celular,0.30,true
+8,3,Recarga de transporte,0.20,true
+9,4,Pago de tarjeta de credito,0.70,true
+10,4,Servicio de gestion financiera,1.50,true
