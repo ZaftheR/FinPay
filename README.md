@@ -35,7 +35,7 @@ El modelo relacional utiliza cinco tablas:
 
 Todas las relaciones señaladas son **1:N**. Las cinco tablas tienen clave primaria y las dependencias se implementan con claves foráneas. También se utilizan restricciones como `NOT NULL`, `UNIQUE` y `CHECK`, y tipos `DATE`, `TIMESTAMP` y `NUMERIC` para fechas e importes.
 
-El modelo entidad-relación visual se incluirá en `diagrama_er.png` como complemento del proyecto.
+El modelo entidad-relación se encuentra disponible en el archivo [`diagrama_er.png`](diagrama_er.png), donde se visualizan las cinco tablas, sus atributos, claves primarias, claves foráneas y relaciones con cardinalidad 1:N.
 
 ## 3. Dataset
 
